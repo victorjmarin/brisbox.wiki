@@ -3,7 +3,6 @@
 * Stripe https://atmospherejs.com/mrgalaxy/stripe
 * Email verification
     * http://docs.meteor.com/#/full/accounts_sendverificationemail
-    * http://www.mightymeteorites.com/articles/how-do-i-send-a-verification-email-using-meteors-user-accounts-package
 * Background video:  http://www.coverr.co/
 
 ## Dependencies
