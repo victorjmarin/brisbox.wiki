@@ -4,6 +4,7 @@
 * Email verification
     * http://docs.meteor.com/#/full/accounts_sendverificationemail
 * Background video:  http://www.coverr.co/
+* Subs pag: https://atmospherejs.com/percolate/paginated-subscription
 
 ## Dependencies
 
